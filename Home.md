@@ -1,0 +1,2 @@
+Welcome to the COMFORT wiki!
+This web application will help most developers in Kenya to contribute to software solutions especially in Sahara Africa whereby majority of computer students have a feeling that programming is hard...This will be a forum to ask, answer and help each other. 
